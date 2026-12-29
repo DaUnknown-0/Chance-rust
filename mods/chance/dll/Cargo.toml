@@ -1,0 +1,13 @@
+[package]
+name = "dll-chance"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "chance"
+crate-type = ["cdylib"]
+
+[dependencies]
+il2.workspace = true
+chance = { path = ".." }
