@@ -3,7 +3,7 @@ using BepInEx;
 
 namespace TOR_ChanceModifier
 {
-    [BepInPlugin("com.tormod.chancemodifier", "TOR - Unknown Chaos", "1.5.0")]
+    [BepInPlugin("com.tormod.chancemodifier", "TOR - Unknown Chaos", "2.0.0")]
     [BepInProcess("Among Us.exe")]
     [BepInDependency("me.eisbison.theotherroles")]
     public class ChancePlugin : TorRust.RustPlugin
